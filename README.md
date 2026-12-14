@@ -13,11 +13,6 @@
 ## 它算什么
 
 输入一个场次 CSV，输出一份 Markdown 复盘报告，包含：
-
-> **Free version** — turn a livestream CSV export into a GMV review report: daily GMV, peak vs. baseline, ROI checks.
-> > **Pro version** ($9, one-time) adds multi-room comparison, anomaly flags and a ready-to-send review summary: https://agensi.io/skills/livestream-review-agent-pro-csv-to-gmv-report
-> > > Built by a livestream operator who ran 2 rooms / 2 hosts, ~¥142k daily GMV baseline (peak ¥202,788 on 2026-02-24, labeled separately), Qianchuan net ROI 50+.
-> > > 
 - 总成交额、场均成交额、总观看、总订单、整体转化率（订单 / 观看）
 - 总时长、小时产出（成交额 / 小时）
 - 最好 / 最差场次、转化率最高 / 最低场次、峰值日
